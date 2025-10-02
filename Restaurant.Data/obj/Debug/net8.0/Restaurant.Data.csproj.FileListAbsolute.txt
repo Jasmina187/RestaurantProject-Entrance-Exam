@@ -1,0 +1,42 @@
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.deps.json
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.runtimeconfig.json
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.dll
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.pdb
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.AssemblyInfo.cs
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.dll
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\refint\Restaurant.Data.dll
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.pdb
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.genruntimeconfig.cache
+C:\Users\Asus\Desktop\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\ref\Restaurant.Data.dll
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.deps.json
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.runtimeconfig.json
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.dll
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.pdb
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.csproj.AssemblyReference.cache
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.AssemblyInfoInputs.cache
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.AssemblyInfo.cs
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.csproj.CoreCompileInputs.cache
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.dll
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\refint\Restaurant.Data.dll
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.pdb
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.genruntimeconfig.cache
+C:\Users\Student13\Downloads\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\ref\Restaurant.Data.dll
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.deps.json
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.runtimeconfig.json
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.dll
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\bin\Debug\net8.0\Restaurant.Data.pdb
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.csproj.AssemblyReference.cache
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.AssemblyInfoInputs.cache
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.AssemblyInfo.cs
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.csproj.CoreCompileInputs.cache
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.dll
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\refint\Restaurant.Data.dll
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.pdb
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\Restaurant.Data.genruntimeconfig.cache
+C:\Users\Student13\Pictures\Restaurant (1)\Restaurant (1)\Restaurant (1)\Restaurant\Restaurant\Restaurant.Data\obj\Debug\net8.0\ref\Restaurant.Data.dll

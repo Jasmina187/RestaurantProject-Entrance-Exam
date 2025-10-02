@@ -1,0 +1,10 @@
+Иван,Петров, 0888123450, ivan.petroff@gmail.com
+Мария,Георгиева, 0888123451, maria.g@gmail.com
+Георги,Иванов, 0888123452, g.ivanov@gmail.com
+Николай,Тодоров, 0888123453, ntodorov@gmail.com
+Стефан,Стефанов, 0888123454, stefan.s@gmail.com
+Десислава,Михайлова, 0888123455, d.mihaylova@gmail.com
+Радостина,Костова, 0888123456, rado.kostova@gmail.com
+Петър,Николов, 0888123457, petar.n@gmail.com
+Александра,Димитрова, 0888123458, alex.d@gmail.com
+Борис,Алексиев, 0888123459, b.alexiev@gmail.com
